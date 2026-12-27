@@ -1,0 +1,115 @@
+# Формат трека: Название — Артист
+
+[подсказка]
+текст: Чарт уже доступен
+кнопка: поиск
+
+[чарт]
+Нас укроет ночь — MACAN
+Windows — Big Baby Tape, kizaru
+Новогодняя — Дискотека Авария
+Международная — Weeka
+Goodbye America — MACAN
+Знак — Toxi$, Дора
+Не виновен — ICEGERGERT
+Династия — VILLIAN
+Terminal C — MACAN
+Last Christmas — Wham!
+
+[плейлист]
+название: Снежная мгла
+описание: Новогодние и зимние хиты: от Дискотеки Аварии до Фрэнка Синатры.
+цвет: #2f6fb5
+номер: 1
+Навсегда зима (из к/с «Красная поляна») — FEDUK
+Новогодняя — Дискотека Авария
+Холодно не будет — Mary Gu, МОТ
+Новогодняя песня — The Limba, JONY, ЕГОР КРИД, А4
+Снег идет — Глюк'oZa
+Merry Christmas — Ed Sheeran, Elton John
+Звенит январская вьюга — Нина Бродская
+Новый Год — Андрей Катиков, IOWA, FEDUK, OG Buda, ЛСП
+С Новым годом! (Молодыми) — Руки Вверх!
+Жить в кайф — Макс Корж
+Blinding Lights — The Weeknd
+Кабы не было зимы — Zivert, LYRIQ
+Jingle Bell Rock — Bobby Helms
+Звенит январская вьюга — ANNA ASTI
+Happy New Year — ABBA
+Новый год — Руки Вверх!
+Улыбайся — IOWA
+Никаких больше вечеринок — CREAM SODA
+Let It Snow (Remastered) — Frank Sinatra
+Новый год! — SEREBRO
+Memories — David Guetta, Kid Cudi
+Дико тусим — Даня Милохин, Николай Басков
+One More Time (Short Radio Edit) — Daft Punk
+Moves Like Jagger — Maroon 5, Christina Aguilera
+Это Новый год — NYUSHA
+Плачу на техно — CREAM SODA, ХЛЕБ
+
+[плейлист]
+название: В ожидании чуда
+описание: Тёплые песни, под которые наряжают ёлку и ждут полночь.
+цвет: #b3232f
+номер: 2
+Новогодняя — Дискотека Авария
+Навсегда зима (из к/с «Красная поляна») — FEDUK
+Звенит январская вьюга — Нина Бродская
+Зима-холода — Андрей Губин
+Новогодняя — Verka Serduchka
+Новый год — MAYOT
+Хлопья летят наверх — FEDUK
+Песенка о медведях — Аида Ведищева
+Мандаринка — Ольга Бузова, DAVA
+Снег идет — Глюк'oZa
+Песня про зайцев — Юрий Никулин
+Last Christmas slowed & reverb — Joseph Laks
+Новогодняя песня — The Limba, JONY, ЕГОР КРИД, А4
+
+[плейлист]
+название: Новинки
+описание: Свежие релизы пятниц 18 и 25 декабря.
+цвет: #1f7a4d
+номер: 3
+Новый Год — Андрей Катиков, IOWA, FEDUK, OG Buda, ЛСП
+Ред флаг — Баста
+А любовь — SHAMAN, Ирина Круг
+Новый год — GAYAZOV$ BROTHER$
+Королева — SABI
+Беги, вьюга — Uma2rman
+Три белых коня — Мария Зайцева
+Ой, мороз — Пелагея
+Подарок — 10AGE
+Сердечко — Gorilla Zippo, Alexander Popov
+Алло, Алло — Филипп Киркоров
+Фонари — HOLLYFLAME
+Заново — Zvonkiy
+Новый полет — ASAMMUELL, ADUSHKINA
+Огоньки — Дмитрий Журавлев
+
+[пулл]
+Hi hater — MACAN
+Первая буква имени — MACAN
+Международная — Weeka
+Шадэ — By Индия, Xcho, MOT
+GAZ — Zivert
+БАНК — Zivert, ICEGERGERT
+Феникс — BEARWOLF
+Тону — HOLLYFLAME
+NOBODY — Aarne, Toxi$, Big Baby Tape
+Отношения — LIZA BOYKA, MIA BOYKA
+Ледяное сердце — Татьяна Буланова
+Лампочки — ARTIK & ASTI
+если я буду в средневековье у меня будет огромный мечь — nyan.mp3
+GTA Vl — Big Baby Tape
+Под новый год — Betsy, Ded M
+Звенит январская вьюга — Нина Бродская
+Если я буду танцевать — Баста, Моя Мишель
+Шёлк — Ваня Дмитриенко
+не святая — Zivert
+Новогодняя — Дискотека Авария
+Happy New Year — ABBA
+Last Christmas — Wham!
+Про красивую жизнь — БАНД'ЭРОС
+Три белых коня — Лариса Долина
