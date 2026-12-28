@@ -1,20 +1,21 @@
 Формат трека: Название — Артист
 
 [подсказка]
-текст: Музыка снова доступна! 
+текст: Очередная поломка. Можно заглянуть в скачанное
 кнопка: библиотека
 
 [чарт]
 Не виновен — ICEGERGERT, A-THIS 52 
-Windows — Big Baby Tape, kizaru
 Новогодняя — Дискотека Авария | вверх
+Windows — Big Baby Tape, kizaru | вниз
 Международная — Weeka
 Goodbye America — MACAN
-Знак — Toxi$, Дора
 Под Новый Год — Betsy, Ded M | вверх
-Зима-холода — Андрей Губин | вверх
-Terminal C — MACAN
+Знак — Toxi$, Дора | вниз
+Зима-холода — Андрей Губин 
 GTA VI — Big Baby Tape | вверх
+Terminal C — MACAN | вниз
+
 
 [плейлист]
 название: Снежная мгла
@@ -74,32 +75,21 @@ Last Christmas slowed & reverb — Joseph Laks
 цвет: #1f7a4d
 номер: 3
 Нас укроет ночь — MACAN, Kiliana
-Земляк — Koss, ПЛУТТО
-Не виновен — ICEGERGERT, A-THIS 52
 Windows — Big Baby Tape, kizaru
-КИС Ю — NEXTIME, Даник
+Не виновен — ICEGERGERT, A-THIS 52
+Слово чушпана —- Кореш
+Боря флоу — Платина, Big Baby Tape
 Terminal C — MACAN
 Запах духов — MACAN, Полка
-ДИНАСТИЯ — VILLIAN, madk1d
+Будет лучше — MAYOT, Toxi$
 Без названия 2 — MACAN
 Goodbye America — MACAN
-Весь этот мир — NEMIGA, Дорогой Дневник
+Холода — Кореш, Тима Белорусских, Мэйби Бэйби
 Сгореть — NAVAI
-Украсть тебя — МАЯК X
-Ты не бойся ночи — ENZRO
 Корабли — MACAN
 Международная — Weeka
-ЗНАК — Toxi$, Дора
 Крысы проиграли — BUSHIDO ZHO
-Просто Саша — Loc-Dog
-Не сбылось — Анет Сай
-Так и так — Коста Лакоста
-останься здесь — LYRIQ
-Договорнячок — Skurt, mzlff
-9 2 4 5 — CMH
-Отморозок — VAVAN
 Новый год — Андрей Катиков, IOWA, FEDUK, OG Buda, ЛСП
-Моё одиночество — Джизус
 
 [плейлист]
 название: Чистим мандарины
